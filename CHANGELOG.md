@@ -1,5 +1,10 @@
 # Changelog
 
+## Frontend UI 0.1.3
+
+- Support Orcestr UI 1.x while preserving the existing 0.7 and 0.8 peer ranges.
+- Build and test the frontend workspace with UI 1.0.0.
+
 ## Frontend UI 0.1.2
 
 - Support Orcestr UI 0.8 and verify checkout against UI 0.8.3.
